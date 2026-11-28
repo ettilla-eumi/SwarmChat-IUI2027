@@ -18,13 +18,14 @@
 ![Research](https://img.shields.io/badge/Research-Human--Swarm%20Interaction-203864?style=for-the-badge)
 ![Framework](https://img.shields.io/badge/Framework-SwarmChat-00897B?style=for-the-badge)
 ![Verification](https://img.shields.io/badge/Verification-Deterministic-6554C0?style=for-the-badge)
-![Artifact](https://img.shields.io/badge/Artifact-Under%20Preparation-D97706?style=for-the-badge)
+![Artifact](https://img.shields.io/badge/Artifact-v1.0%20Release%20Candidate-203864?style=for-the-badge)
 
 [Overview](#research-overview) •
 [Architecture](#conceptual-architecture) •
 [Evaluation](#experimental-evaluation) •
 [Results](#experimental-results) •
 [Artifact](#research-artifact) •
+[Reproduction](#reproduction) •
 [Publications](#research-evolution-and-previous-publication)
 
 </div>
@@ -241,8 +242,8 @@ processing cost of 0.172 ms relative to the generic object.
 
 In the separate supplementary profiling evaluation,
 BT+ adds a paired case-level median processing cost
-of 0.331 ms relative to the original Behaviour Tree
-condition.
+of 0.331 ms relative to the unextended Behaviour Tree
+condition measured in the same supplementary protocol.
 
 The original and supplementary profiling measurements
 are interpreted separately.
@@ -271,51 +272,116 @@ subsequent research.
 
 ## Research Artifact
 
-### Artifact Scope
+This paper-specific artifact contains evaluation datasets,
+recorded experimental results, archived simulation telemetry,
+offline case-generation and verification implementations,
+and reproduction and analysis scripts.
 
-This repository is being prepared as a paper-specific
-research artifact supporting the controlled evaluation
-reported in the accompanying manuscript.
+The August evaluation and the November supplementary
+BT+ evaluation are maintained separately.
 
-The planned release includes:
+### Artifact Inventory
 
-| Material | Purpose |
+| Resource | Description |
 |---|---|
-| Evaluation datasets | Inspection of controlled experimental cases |
-| Recorded experimental results | Verification of reported evaluation findings |
-| Benchmark case-generation scripts | Reproduction of controlled test cases |
-| Analysis and reproduction scripts | Reconstruction of reported evaluation analyses |
-| Supplementary BT+ records | Inspection of the stronger-baseline comparison |
-| Reproducibility documentation | Explanation of evaluation procedures and artifact scope |
+| [Evaluation datasets and records](evaluation/) | Data inventory and experimental records |
+| [Original August evaluation](evaluation/01_august_audit/) | Original offline results, execution ledger and statistical summaries |
+| [Deterministic regeneration](evaluation/02_regenerated/) | Comparison of selected historical and regenerated output fields |
+| [Supplementary BT+ evaluation](evaluation/03_new_BT/) | Cases, canonical inputs, decisions, timing measurements and worked examples |
+| [Reproduction guide](IUI5078/README.md) | Requirements, commands, case construction and analysis procedures |
+| [Offline implementation](IUI5078/source/) | Recovered case-generation and verification implementations and final ablation extract |
+| [Archived simulation telemetry](IUI5078/archives/) | Recorded technical logs and archive-member checksums |
+| [Source and archive provenance](IUI5078/PROVENANCE.json) | Source extraction, hashes and documented log redactions |
+| [Validation report](IUI5078/VALIDATION.json) | Validation of the extracted offline reproduction workflow |
+| [File integrity manifest](IUI5078/SHA256SUMS.txt) | Checksums for the reproduction materials |
+| [Evaluation integrity manifest](evaluation/SHA256SUMS.txt) | Checksums for the evaluation materials |
 
-The original experimental records and supplementary
-evaluation are maintained separately.
+### Reproduction
 
-### Reproducibility
+Python 3.10 or later is required. The offline workflow
+uses the Python standard library; `psutil` is optional
+for process-level RSS measurement.
 
-The artifact is scoped to the controlled evaluation
-reported in this paper.
+ROS, Gazebo, external model services and live input
+devices are not required for this workflow.
 
-Reproduction of the recorded Gazebo analysis is
-distinguished from independent rerunning of the
-historical robot simulations.
+Download or clone the repository while retaining its
+directory structure. From the repository root:
 
-Recovered source and reconstructed analysis scripts
-will be identified separately from the original
-recorded experimental data.
+```sh
+cd IUI5078
+python3 verify_integrity.py
+python3 run_iui.py --output-parent ./results
+python3 recorded_analysis.py --output ./results/recorded_effects.json
+```
 
-The broader SwarmChat framework and its ongoing
-development remain outside the scope of this
-paper-specific release.
+To additionally regenerate the original three-condition
+profiling protocol:
 
-### Release Status
+```sh
+python3 run_iui.py --output-parent ./results --repeat-original-cost
+```
 
-The research artifact is currently under preparation
-and internal review.
+The runner creates a separate dated results directory
+and ZIP without overwriting the recorded evaluation files.
 
-The release inventory, reproduction instructions,
-licensing information and persistent identifier will
-be provided following finalisation.
+The two sequential telemetry archive parts are reassembled
+by the runner; manual extraction is unnecessary.
+
+Absolute timing measurements depend on the execution
+environment.
+
+### Evaluation Procedures and Provenance
+
+The 400-case benchmark crosses four task families,
+five base instructions per task, four ambiguity levels
+and five wording variants.
+
+Gold labels follow the declared verification requirements
+and are design-derived rather than independent human
+annotations. The ablation task–action challenge is
+distinct from the valid benchmark A1 condition.
+
+The execution audit selects the latest eligible terminal
+record for each formal scheduled trial ID and retains
+earlier eligible records.
+
+Primary paired analyses use the 51 complete
+task–environment–seed blocks with matching recorded
+executor versions across conditions (153 trials);
+the full 180-trial ledger is retained for descriptive
+reporting.
+
+The released offline implementations are extracts of
+recovered source, not byte-identical copies of the
+complete historical application.
+
+The original V22 manifest lacks a source-file hash,
+and the historical benchmark records do not contain
+every serialized canonical input.
+
+Regenerated deterministic fields are therefore
+distinguished from original recorded data and
+newly measured timing values.
+
+Reproduction of recorded Gazebo analyses does not
+constitute independent rerunning of the historical
+simulations: authenticated source snapshots of all
+historical executor versions are unavailable.
+
+The complete operator interface, robot controller
+and subsequent SwarmChat developments are outside
+the scope of this paper-specific artifact.
+
+See the [reproduction guide](IUI5078/README.md)
+for detailed procedures and
+[provenance documentation](IUI5078/PROVENANCE.json)
+for the extraction scope and documented redactions.
+
+**Artifact version:** v1.0 release candidate.
+
+A persistent archive identifier has not yet been
+assigned. No public reuse licence is currently granted.
 
 ---
 
@@ -339,11 +405,8 @@ Interfaces (IUI 2027).
 
 February 8–11, 2027 · Helsinki, Finland.
 
-**Publication status:** Conditionally accepted;
-camera-ready preparation.
-
-Publication and artifact links will be added
-following finalisation.
+**Publication status:** Conditionally accepted.
+The final publication DOI has not yet been assigned.
 
 ---
 
@@ -413,8 +476,8 @@ reported paper-specific evaluation.
 Please cite the corresponding publication when
 referencing the research.
 
-Copyright, ownership, release permissions and
-licensing will be confirmed before public distribution.
+Reuse is subject to applicable rights and licensing
+terms. No public reuse licence is currently granted.
 
 ---
 
