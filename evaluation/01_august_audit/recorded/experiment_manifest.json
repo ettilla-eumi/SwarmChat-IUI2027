@@ -1,0 +1,48 @@
+{
+  "benchmark_design": "4 tasks x 5 intents x 4 ambiguity levels x 5 variants x 3 representations",
+  "code_version": "SwarmChat-IUI-2027-RESILIENT-PARTIAL-SUCCESS-V22-2026-08-06",
+  "environment": {},
+  "environments": [
+    "Open Field",
+    "City Park",
+    "Wall Maze"
+  ],
+  "expected_output_rows": {
+    "ablation_results.csv": 2400,
+    "formal_gazebo_trial_schedule.csv": 180,
+    "fuzzing_results.csv": 900,
+    "grammar_coverage_matrix.csv": 64,
+    "multimodal_equivalence.csv": 240,
+    "representation_results.csv": 1200,
+    "resource_profile.csv": 7200
+  },
+  "foundation_models": "adjacent narrative only; excluded from locked suite",
+  "gazebo_design": "4 tasks x 3 difficulties x 5 seeds x 3 representations = 180 trials",
+  "generated_at": "2026-08-07T12:22:02.039+00:00",
+  "paper_scope": "ACM IUI pre-user technical system evaluation",
+  "platform": "Linux-6.8.0-60-generic-x86_64-with-glibc2.35",
+  "profile_repetitions": 30,
+  "profile_warmups": 5,
+  "python": "3.10.12 (main, Nov  4 2025, 08:48:33) [GCC 11.4.0]",
+  "representations": [
+    "C0 Generic Object / No Formal Grammar",
+    "C1 Behaviour Tree/XML",
+    "C2 SwarmChat Motion Grammar"
+  ],
+  "robot_count": 10,
+  "seeds": [
+    101,
+    102,
+    103,
+    104,
+    105
+  ],
+  "session_id": "iui_20260807_201558",
+  "study_count": 3,
+  "tasks": [
+    "Navigate",
+    "Patrol",
+    "Search",
+    "Rescue"
+  ]
+}

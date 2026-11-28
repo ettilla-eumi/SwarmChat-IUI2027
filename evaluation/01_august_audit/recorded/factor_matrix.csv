@@ -1,0 +1,8 @@
+study,component,factors,levels,repetitions,expected_rows
+Study 1,grammar coverage,obligation x form,16 x 4,1,64
+Study 1,representation comparison,formulation x representation,400 x 3,1,1200
+Study 1,ablation,formulation x ablation variant,400 x 6,1,2400
+Study 1,grammar-aware fuzzing,seed plan x mutation family x representation,25 x 12 x 3,1,900
+Study 1,multimodal equivalence,task x intent type x channel x realisation,4 x 5 x 4 x 3,1,240
+Study 2,Gazebo execution,task x environment/difficulty x seed x representation,4 x 3 x 5 x 3,1,180
+Study 3,resource profile,case x representation,80 x 3,30,7200

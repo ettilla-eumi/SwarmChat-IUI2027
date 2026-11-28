@@ -1,0 +1,28 @@
+{
+  "allowed_actions": [
+    "Allocate",
+    "Deliver",
+    "Detect",
+    "Hold",
+    "Monitor",
+    "MoveRoute",
+    "Patrol",
+    "Rally",
+    "Report",
+    "Return",
+    "Search",
+    "Secure"
+  ],
+  "allowed_control_nodes": [
+    "Sequence",
+    "Fallback",
+    "Parallel"
+  ],
+  "allowed_leaf_nodes": [
+    "Condition",
+    "Action"
+  ],
+  "baseline": "C1 Literature-grounded Behaviour Tree/XML",
+  "fairness": "planner, plan, executor, robots, world, seed and oracles are held constant",
+  "semantics": "shared canonical plan encoded with standard control-flow and leaf nodes"
+}

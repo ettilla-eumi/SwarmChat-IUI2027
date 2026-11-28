@@ -1,0 +1,222 @@
+{
+  "archives_sha256": {
+    "Gazebo_180_FINAL_REPAIRED_20260807.tar.gz": "98fd69f06094ed691f263c44d6b9b44a5650cc93003ea9d5d6e94bf607a4e253",
+    "Study1_FINAL_ABLATION_20260808.tar.gz": "c50595950874622225d9f6b79d168e71f3cefd77ee9097dc8f145fa5c9b2f6bf"
+  },
+  "execution": {
+    "eligible_terminal_records": 231,
+    "scheduled_ids": 180,
+    "version_labels": {
+      "SwarmChat-IUI-2027-FINAL-LOCKED-2026-07-23": 13,
+      "SwarmChat-IUI-2027-COLLISION-SAFE-v4-2026-08-04": 2,
+      "SwarmChat-IUI-2027-FROZEN-CONSTRAINED-PLANNER-V11-2026-08-05": 2,
+      "SwarmChat-IUI-2027-CLUSTER-DYNAMIC-PLANNER-V12-2026-08-05": 2,
+      "SwarmChat-IUI-2027-CHEVRON-STAGING-PLANNER-V13-2026-08-05": 1,
+      "SwarmChat-IUI-2027-GROUP-SCHEDULER-PLANNER-V14-2026-08-05": 1,
+      "SwarmChat-IUI-2027-FINAL-CHECKED-EXECUTOR-V18F-2026-08-06": 1,
+      "SwarmChat-IUI-2027-STABLE-WORKFLOW-V21-2026-08-06": 3,
+      "SwarmChat-IUI-2027-RESILIENT-PARTIAL-SUCCESS-V22-2026-08-06": 1,
+      "SwarmChat-IUI-2027-LIVENESS-FLOW-V26-2026-08-06": 3,
+      "SwarmChat-IUI-2027-CONTINUOUS-MOTION-SAFETY-V28-2026-08-07": 2,
+      "SwarmChat-IUI-2027-V28-STRAIGHT-BEND-FINAL-2026-08-07": 14,
+      "SwarmChat-IUI-2027-V28-STRAIGHT-BEND-ALL-TASKS-FIX-2026-08-07": 87,
+      "SwarmChat-IUI-2027-V29-RESCUE-REDIRECT-2026-08-07": 48
+    },
+    "version_consistent_blocks": 51,
+    "primary_Q_df2": 0.8,
+    "primary_p": 0.6703200460356393,
+    "aggregate": [
+      {
+        "scope": "primary_51",
+        "method": "C0",
+        "task": "ALL",
+        "trials": 51,
+        "full_success": 30,
+        "completed_robots": 370,
+        "assigned_robots": 510,
+        "collision_events": 71
+      },
+      {
+        "scope": "primary_51",
+        "method": "C1",
+        "task": "ALL",
+        "trials": 51,
+        "full_success": 32,
+        "completed_robots": 390,
+        "assigned_robots": 510,
+        "collision_events": 47
+      },
+      {
+        "scope": "primary_51",
+        "method": "C2",
+        "task": "ALL",
+        "trials": 51,
+        "full_success": 32,
+        "completed_robots": 409,
+        "assigned_robots": 510,
+        "collision_events": 41
+      },
+      {
+        "scope": "descriptive_60",
+        "method": "C0",
+        "task": "ALL",
+        "trials": 60,
+        "full_success": 33,
+        "completed_robots": 408,
+        "assigned_robots": 600,
+        "collision_events": 80
+      },
+      {
+        "scope": "descriptive_60",
+        "method": "C1",
+        "task": "ALL",
+        "trials": 60,
+        "full_success": 37,
+        "completed_robots": 454,
+        "assigned_robots": 600,
+        "collision_events": 51
+      },
+      {
+        "scope": "descriptive_60",
+        "method": "C2",
+        "task": "ALL",
+        "trials": 60,
+        "full_success": 35,
+        "completed_robots": 462,
+        "assigned_robots": 600,
+        "collision_events": 46
+      }
+    ]
+  },
+  "units": {
+    "coverage": 64,
+    "benchmark": 1200,
+    "ablation": 2400,
+    "fuzzing": 900,
+    "multimodal": 240,
+    "profile": 7200
+  },
+  "coverage_pass": 64,
+  "fuzz": {
+    "C0": {
+      "detected": 50,
+      "rows": 300,
+      "crashed": 0
+    },
+    "C1": {
+      "detected": 300,
+      "rows": 300,
+      "crashed": 0
+    },
+    "C2": {
+      "detected": 300,
+      "rows": 300,
+      "crashed": 0
+    }
+  },
+  "modality_equivalent": {
+    "Text": 60,
+    "Voice transcript": 60,
+    "Gesture": 60,
+    "UI controls": 60
+  },
+  "historical_median_total_ms": {
+    "C0": 0.980351,
+    "C1": 1.1707155,
+    "C2": 1.1525254999999999
+  },
+  "historical_paired_SC_minus_generic_ms": 0.17246125000000012,
+  "historical_paired_SC_minus_BT_ms": -0.03175650000000019,
+  "decisions": [
+    {
+      "suite": "benchmark",
+      "method": "C0 Generic Object / No Formal Grammar",
+      "cases": 400,
+      "correct": 200,
+      "valid_total": 200,
+      "valid_accepted": 200,
+      "invalid_total": 200,
+      "invalid_rejected": 0
+    },
+    {
+      "suite": "benchmark",
+      "method": "C1 Behaviour Tree/XML",
+      "cases": 400,
+      "correct": 300,
+      "valid_total": 200,
+      "valid_accepted": 200,
+      "invalid_total": 200,
+      "invalid_rejected": 100
+    },
+    {
+      "suite": "benchmark",
+      "method": "C2 SwarmChat Motion Grammar",
+      "cases": 400,
+      "correct": 400,
+      "valid_total": 200,
+      "valid_accepted": 200,
+      "invalid_total": 200,
+      "invalid_rejected": 200
+    },
+    {
+      "suite": "ablation",
+      "method": "FULL_SC",
+      "cases": 400,
+      "correct": 400,
+      "valid_total": 100,
+      "valid_accepted": 100,
+      "invalid_total": 300,
+      "invalid_rejected": 300
+    },
+    {
+      "suite": "ablation",
+      "method": "NO_SEMANTIC_VALIDATION",
+      "cases": 400,
+      "correct": 200,
+      "valid_total": 100,
+      "valid_accepted": 100,
+      "invalid_total": 300,
+      "invalid_rejected": 100
+    },
+    {
+      "suite": "ablation",
+      "method": "NO_TASK_ACTION_CHECK",
+      "cases": 400,
+      "correct": 300,
+      "valid_total": 100,
+      "valid_accepted": 100,
+      "invalid_total": 300,
+      "invalid_rejected": 200
+    },
+    {
+      "suite": "ablation",
+      "method": "NO_SAFETY_CONSTRAINTS",
+      "cases": 400,
+      "correct": 300,
+      "valid_total": 100,
+      "valid_accepted": 100,
+      "invalid_total": 300,
+      "invalid_rejected": 200
+    },
+    {
+      "suite": "ablation",
+      "method": "NO_SAFE_DISPATCH_GATE",
+      "cases": 400,
+      "correct": 100,
+      "valid_total": 100,
+      "valid_accepted": 100,
+      "invalid_total": 300,
+      "invalid_rejected": 0
+    },
+    {
+      "suite": "ablation",
+      "method": "NO_UNTIL_FIELD",
+      "cases": 400,
+      "correct": 300,
+      "valid_total": 100,
+      "valid_accepted": 0,
+      "invalid_total": 300,
+      "invalid_rejected": 300
+    }
+  ]
+}

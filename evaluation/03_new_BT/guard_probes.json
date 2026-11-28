@@ -1,0 +1,32 @@
+[
+  {
+    "probe": "clean",
+    "accepted": true,
+    "reason": "OK"
+  },
+  {
+    "probe": "unresolved_only",
+    "accepted": false,
+    "reason": "REFERENCE_OR_CONTEXT_UNRESOLVED"
+  },
+  {
+    "probe": "context_only",
+    "accepted": false,
+    "reason": "REFERENCE_OR_CONTEXT_UNRESOLVED"
+  },
+  {
+    "probe": "missing_guard",
+    "accepted": false,
+    "reason": "REFERENCE_GUARD_MISSING_OR_MISPLACED"
+  },
+  {
+    "probe": "duplicate_guard",
+    "accepted": false,
+    "reason": "REFERENCE_GUARD_MISSING_OR_MISPLACED"
+  },
+  {
+    "probe": "misplaced_guard",
+    "accepted": false,
+    "reason": "REFERENCE_GUARD_MISSING_OR_MISPLACED"
+  }
+]
