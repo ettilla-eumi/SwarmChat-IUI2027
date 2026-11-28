@@ -1,0 +1,42 @@
+{
+  "status": "COMPLETE",
+  "test_date_utc": "2026-11-28T14:51:53.471440+00:00",
+  "python": "3.13.5 (main, Jul 15 2026, 20:25:40) [GCC 14.2.0]",
+  "platform": "Linux-6.18.57-x86_64-with-glibc2.41",
+  "command": "python3 run_iui.py --output-parent <separate directory> --repeat-original-cost",
+  "matched_historical_deterministic_rows": {
+    "grammar_coverage_matrix.csv": 64,
+    "representation_results.csv": 1200,
+    "fuzzing_results.csv": 900,
+    "multimodal_equivalence.csv": 240,
+    "ablation_results.csv": 2400,
+    "resource_profile.csv": 7200
+  },
+  "primary_blocks": 51,
+  "selected_trial_ids": 180,
+  "primary_Q_p": 0.6703200460356393,
+  "supplementary_decisions": [
+    {
+      "method": "C0",
+      "correct": 200,
+      "cases": 400
+    },
+    {
+      "method": "C1",
+      "correct": 300,
+      "cases": 400
+    },
+    {
+      "method": "C2",
+      "correct": 400,
+      "cases": 400
+    },
+    {
+      "method": "C3",
+      "correct": 400,
+      "cases": 400
+    }
+  ],
+  "recorded_supplementary_bootstrap_reanalysis": "matches saved November timing summary",
+  "note": "Validation of the extracted reproduction workflow; not a rerun of Gazebo and not a replacement of recorded experimental timings."
+}

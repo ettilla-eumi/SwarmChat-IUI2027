@@ -1,0 +1,89 @@
+{
+  "source_extracts": {
+    "offline_v22.py": {
+      "original_filename": "chatbot_v22_package.py",
+      "original_sha256": "28718c226246094a85eb662dab3c04f6ab8740983091a48722230dee2062ba2d",
+      "extract_sha256": "5a0810cbcf9c3175f814da440c32708f543f7d6459e45a24ac6ca7b631cd4544",
+      "retained_evaluation_methods": [
+        "__init__",
+        "event",
+        "_profile_once",
+        "profile_plan",
+        "canonical_examples",
+        "surface_variants",
+        "benchmark_cases",
+        "_intent_for_case",
+        "run_benchmark",
+        "run_fuzzing",
+        "run_multimodal_equivalence",
+        "run_grammar_coverage",
+        "_ablation_result",
+        "run_ablation",
+        "run_profile_suite",
+        "generate_gazebo_schedule"
+      ],
+      "changes": "Extracted offline definitions; removed ROS/Tk/speech imports, ROSBridge and operator application, unrelated EvaluationEngine methods; retained method bodies unchanged."
+    },
+    "offline_final_ablation.py": {
+      "original_filename": "chatbot_final_ablation.py",
+      "original_sha256": "1041f307aeaa8d333155abc973e20ed9b7dc0e0102cab954365130de8becb0f3",
+      "extract_sha256": "62599aa2b78e83e264c41ad13ae875af146bbd6f45c1adf7804a8c22b5ac7f37",
+      "retained_evaluation_methods": [
+        "__init__",
+        "event",
+        "_profile_once",
+        "profile_plan",
+        "canonical_examples",
+        "surface_variants",
+        "benchmark_cases",
+        "_intent_for_case",
+        "run_benchmark",
+        "run_fuzzing",
+        "run_multimodal_equivalence",
+        "run_grammar_coverage",
+        "_ablation_result",
+        "run_ablation",
+        "run_profile_suite",
+        "generate_gazebo_schedule"
+      ],
+      "changes": "Extracted offline definitions; removed ROS/Tk/speech imports, ROSBridge and operator application, unrelated EvaluationEngine methods; retained method bodies unchanged."
+    }
+  },
+  "gazebo_archive": {
+    "original_sha256": "98fd69f06094ed691f263c44d6b9b44a5650cc93003ea9d5d6e94bf607a4e253",
+    "released_sha256": "40fd6111a021f3df8a19eef8cb6326fe8b1188cd8ba4fbb5467f8981ceb11d29",
+    "parts": [
+      {
+        "file": "gazebo_august.tar.gz.part01",
+        "bytes": 15728640,
+        "sha256": "4b659882861fd4c873899d9f76c7b299af766cee5fe7a008ae32f8756763ef04"
+      },
+      {
+        "file": "gazebo_august.tar.gz.part02",
+        "bytes": 13283197,
+        "sha256": "4e7c150b1760e017b71b44807605af4c1951e1aed7fbc057201e6a907795b8b0"
+      }
+    ],
+    "file_count": 466,
+    "redactions": [
+      {
+        "member": "logs/swarmchat_iui_execution/exec_20260720_130719/execution_status_events.jsonl",
+        "original_sha256": "0f6fcd61ade143544f5451e93969d14abfc6e6638f095255c9840be12b68a8e8",
+        "released_sha256": "86b8531062453149826412be4220762aefdeeeb1f6e9e6e1cf251e0c46254ac4",
+        "replacements": 1
+      },
+      {
+        "member": "logs/swarmchat_iui/iui_20260807_201558/evaluation_events.jsonl",
+        "original_sha256": "8b0ee0a8164fa960fad74aab7d1cd6a150a16f6be8133dacb4303a5ac6a739ca",
+        "released_sha256": "4176616e29efa141d25cc57fd4d1f0bbd9af22a0de035c686723d87ed96506d6",
+        "replacements": 23
+      }
+    ],
+    "note": "Repacked regular files; original member paths retained. Local home paths redacted in two event logs. All other member bytes unchanged. Earlier/interrupted records retained."
+  },
+  "final_ablation": {
+    "original_archive_sha256": "c50595950874622225d9f6b79d168e71f3cefd77ee9097dc8f145fa5c9b2f6bf",
+    "released_csv_sha256": "01b752ebdf77197df58743c95430a1eeebd9f0fdc693121a277ec6a4cc68795c",
+    "note": "Authoritative final ablation CSV is in evaluation/01_august_audit/recorded. Original archive contains full chatbot source and is not redistributed."
+  }
+}
