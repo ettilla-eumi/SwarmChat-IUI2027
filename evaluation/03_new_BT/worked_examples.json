@@ -1,0 +1,40 @@
+[
+  {
+    "illustration": "Navigate there",
+    "source": "scripted transcript and pointing token",
+    "gesture": "POINT",
+    "pointed_at": "",
+    "context": "Open Field; robots 1, 2, 3; speed 0.4; duration 120",
+    "errors": [
+      "GESTURE_TARGET_UNRESOLVED"
+    ],
+    "first_gate_code": "GESTURE_TARGET_UNRESOLVED",
+    "accepted": false,
+    "possible_message": "The destination is unclear. Select the target and submit again."
+  },
+  {
+    "illustration": "Patrol W1",
+    "source": "scripted transcript and pointing token",
+    "gesture": "POINT",
+    "pointed_at": "W2",
+    "context": "Open Field; robots 1, 2, 3; speed 0.4; duration 120",
+    "errors": [
+      "MODALITY_CONFLICT",
+      "VOICE_GESTURE_MISMATCH"
+    ],
+    "first_gate_code": "MODALITY_CONFLICT",
+    "accepted": false,
+    "possible_message": "Your voice names W1 and your point selects W2. Choose one target and submit again."
+  },
+  {
+    "illustration": "Patrol W1",
+    "source": "scripted transcript and pointing token",
+    "gesture": "POINT",
+    "pointed_at": "W1",
+    "context": "Open Field; robots 1, 2, 3; speed 0.4; duration 120",
+    "errors": [],
+    "first_gate_code": "OK",
+    "accepted": true,
+    "possible_message": "The two inputs name W1. Review the complete planned route before forwarding."
+  }
+]

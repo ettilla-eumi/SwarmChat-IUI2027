@@ -1,0 +1,33 @@
+scope,metric,blocks,test,df,statistic,p
+Study1_400,correct_decision,400,Cochran Q,2,300.0,7.175095973164411e-66
+primary_51_ALL,success,51,Cochran Q,2,0.8,0.6703200460356393
+primary_51_ALL,robots_completed,51,Friedman,2,13.194805194805243,0.0013639060538592875
+primary_51_ALL,collision_count,51,Friedman,2,10.194444444444516,0.006113705515834843
+primary_51_ALL,first_motion_latency_s,51,Friedman,2,0.27450980392154634,0.8717479875374626
+primary_51_ALL,elapsed_s,51,Friedman,2,3.5686274509804434,0.16791225536892437
+primary_51_Navigate,success,8,Cochran Q,2,1.5,0.4723665527410147
+primary_51_Navigate,robots_completed,8,Friedman,2,1.0769230769230769,0.583645478143574
+primary_51_Navigate,collision_count,8,Friedman,2,0.15384615384615385,0.925961078642316
+primary_51_Navigate,first_motion_latency_s,8,Friedman,2,0.25,0.8824969025845955
+primary_51_Navigate,elapsed_s,8,Friedman,2,1.75,0.4168620196785084
+primary_51_Patrol,success,15,Cochran Q,2,3.0,0.22313016014842982
+primary_51_Patrol,robots_completed,15,Friedman,2,20.509803921568633,3.518460388110627e-05
+primary_51_Patrol,collision_count,15,Friedman,2,12.382978723404241,0.0020467760921467648
+primary_51_Patrol,first_motion_latency_s,15,Friedman,2,0.9333333333333371,0.627089085273055
+primary_51_Patrol,elapsed_s,15,Friedman,2,2.1333333333333258,0.3441537868654137
+primary_51_Search,success,13,Cochran Q,2,,1.0
+primary_51_Search,robots_completed,13,Friedman,2,0.0,1.0
+primary_51_Search,collision_count,13,Friedman,2,0.0,1.0
+primary_51_Search,first_motion_latency_s,13,Friedman,2,0.1538461538461604,0.9259610786423129
+primary_51_Search,elapsed_s,13,Friedman,2,2.0,0.36787944117144233
+primary_51_Rescue,success,15,Cochran Q,2,3.5,0.17377394345044514
+primary_51_Rescue,robots_completed,15,Friedman,2,2.923076923076888,0.2318792628481964
+primary_51_Rescue,collision_count,15,Friedman,2,3.499999999999944,0.17377394345045
+primary_51_Rescue,first_motion_latency_s,15,Friedman,2,0.4000000000000057,0.8187307530779795
+primary_51_Rescue,elapsed_s,15,Friedman,2,1.5999999999999943,0.4493289641172229
+ledger_60_ALL,success,60,Cochran Q,2,1.8461538461538463,0.39729471319771126
+ledger_60_ALL,robots_completed,60,Friedman,2,17.95876288659792,0.0001259807496426338
+ledger_60_ALL,collision_count,60,Friedman,2,12.923076923076863,0.0015623901832581746
+ledger_60_ALL,first_motion_latency_s,60,Friedman,2,0.6333333333333258,0.7285735725113957
+ledger_60_ALL,elapsed_s,60,Friedman,2,3.6000000000000227,0.16529888822158467
+Study3_80,within_case_median_ms,80,Friedman,2,66.32500000000005,3.960128185865977e-15

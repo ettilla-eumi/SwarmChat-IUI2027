@@ -1,0 +1,17 @@
+{
+  "unit": "milliseconds",
+  "scope": "encode and full verification decision; no shared planning, allocation tracing, ROS or robot motion",
+  "per_method_median_over_repetitions": {
+    "C0": 0.2922,
+    "C1": 0.359325,
+    "C2": 0.493682,
+    "C3": 0.692377
+  },
+  "paired_C3_minus_C1_median_ms": 0.33146675000000003,
+  "paired_bootstrap_95_percentile_ms": [
+    0.31784200000000007,
+    0.35676399999999997
+  ],
+  "paired_cases": 80,
+  "resamples": 10000
+}
